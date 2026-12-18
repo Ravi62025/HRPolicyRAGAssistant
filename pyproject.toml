@@ -1,0 +1,46 @@
+
+[project]
+name = "hrpolicyragassistant"
+version = "0.1.0"
+description = "Local RAG-based HR Policy Assistant"
+readme = "README.md"
+authors = [
+    { name = "Ravi62025", email = "chaudharyabhiranjan129@gmail.com" }
+]
+requires-python = ">=3.13,<3.14"
+
+dependencies = [
+    "python-dotenv",
+
+    # LangChain and LangGraph
+    "langchain>=1.0,<2",
+    "langchain-core>=1.0,<2",
+    "langchain-text-splitters",
+    "langgraph>=0.2",
+
+    # Groq LLM
+    "langchain-groq>=1.2.1",
+
+    # Local embeddings
+    "langchain-huggingface",
+    "sentence-transformers",
+
+    # Local Qdrant and hybrid retrieval
+    "langchain-qdrant",
+    "qdrant-client",
+    "fastembed",
+
+    # Document processing
+    "pypdf",
+    "python-docx",
+    "python-pptx",
+
+    # Streamlit application
+    "streamlit",
+
+    # LangGraph Studio
+    "langgraph-cli[inmem]",
+]
+
+[tool.uv]
+package = false
